@@ -1,0 +1,18 @@
+type Product {
+  id: ID!
+  name: String!
+  price: Float!
+}
+
+input NewProduct {
+  name: String!
+  price: Float!
+}
+
+type Query {
+  products: [Product!]!
+}
+
+type Mutation {
+  createProduct(input: NewProduct!): Product!
+}
